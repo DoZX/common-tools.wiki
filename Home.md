@@ -1,1 +1,1 @@
-Welcome to the common-tools wiki!
+# 在这里记录的文档会被系统收录。
