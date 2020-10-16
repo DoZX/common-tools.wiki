@@ -1,1 +1,1 @@
-# 在这里记录的文档会被 _common-tools_ 系统收录。
+# _common-tools wiki Home_
